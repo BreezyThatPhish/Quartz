@@ -38,6 +38,14 @@ The posterchild of open source.
 ![[Pasted image 20260929210433.png]]
 <br>
 
+#### <font style="color:grey"> Streamer Bot</font>
+[Streamerbot](https://streamer.bot/) is a really capable piece of software that bears the weight of a lot of my goofs & gaffs, but can be used to do far more sensible things as well. 
+The amount of interactions this thing has at a base level is fantastic, but with some code know how you can really get it to do most of anything. For me, the most valuable thing it can do is allow twitch events to interface with my OBS, which opens a whole world of chat interaction, but again you can really use this for a ton of stuff, its super powerful. 
+For anyone wanting to make a more bespoke or automated stream setup I'd really encourage learning it or something like it, I've heard [SAMMI Bot](https://sammi.solutions/) is also cool. 
+Below is an example of my TV redeem, where for a price people can play a random file in a designated folder. Additionally there's a system that allows people to communally contribute towards buying a "TV License" for stream that brings the cost of the TV redeem *way down*. 
+![[TV Minecraft movie.mp4]]
+<br>
+
 #### <font style="color:grey"> KDENLive </font>
 I do my editing in [KDENLive](https://kdenlive.org/). 
 

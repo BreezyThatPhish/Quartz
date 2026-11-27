@@ -6,7 +6,8 @@ comments: "false"
 #### <font style="color: grey"> ilo kulupu luka mi musi sitelen </grey>
 A mod kindly made for me by [Flazhik](https://github.com/Flazhik), it allows various Ultrakill related channel points on my twitch stream to go right through and effect the game directly and instantly. Loadout changes, PSX Graphic settings, hitstop modification, etc. 
 Its a hilarious mod that allows for a great amount of viewer agency and its been a great boon to have, however its syntax is a little precise. So this page is dedicated entirely to explaining how to use it. 
-![[arm stolen.mp4]]
+![[robbed.mp4]]
+
 # General Prompt Syntax
 
 All of these go through point redeems, and all those that require a text input follow universal syntax. 
@@ -66,7 +67,13 @@ This has four parameters that are all optional, you can do as many or as few as 
 
 # Change Loadout 
 
-The most complicated one. Each weapon is its own parameter and has multiple aliases it can go by, and some have multiple values they can be set to. 
+The most complicated one. Each weapon is its own parameter has multiple aliases it can go by, and some have multiple values they can be set to, alongside a custom tier system. 
+
+**Tiers**
+There are three tiers of loadout redeem, the higher the tier the more of my arsenal it can change. 
+The Ultrakill arsenal, at time of writing, has 18 "variables"; each weapon has 3 slots that can be manipulated + the three arms (so 5 weapons * 3 variants each + 3 arms = 18 total "things" that can be modified). 
+Tier one can change 6 variables, tier two can change 12 and tier 3 can change all 18. They have escalating prices and relative cooldowns. 
+Loadout changes of a different tier will completely override any priorly active loadout redeems, as it first sets me back to a default state and modifies from there, thus they cannot be stacked (eg if a tier 1 was currently active and changing my revolvers and shotguns, and a tier 2 was activated that changed my nailguns through to my rocket launcher, my revolvers and shotguns would be returned to normal). 
 
 **Weapon Parameters**
 - Revolver: rev, revolver 
